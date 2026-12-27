@@ -50,12 +50,12 @@
             redistributor-stride = <0 0x40000>;
         };
 
+        // OPD2513 exposes this provider to the UFS host (stream ID 0x60).
         apps_smmu: iommu@15000000 {
             compatible = "qcom,qsmmu-v500";
             unixnu,adt-name = "apps-smmu";
             reg = <0 0x15000000 0 0x100000>;
             #iommu-cells = <2>;
-            status = "disabled";
         };
 
         ufs: ufshc: ufshc@1d84000 {
